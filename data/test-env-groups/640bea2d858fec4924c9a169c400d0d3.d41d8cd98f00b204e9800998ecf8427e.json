@@ -1,0 +1,1 @@
+{"id":"640bea2d858fec4924c9a169c400d0d3.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/test/permission-store.test.ts#permission-store > hasAllPermissions > returns true only when every code is held","name":"returns true only when every code is held","status":"passed","testResultsByEnv":{"default":"5566b3b4144d5bb713f675ff07baab6e"}}

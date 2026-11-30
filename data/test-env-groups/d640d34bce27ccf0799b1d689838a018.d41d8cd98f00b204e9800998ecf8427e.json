@@ -1,0 +1,1 @@
+{"id":"d640d34bce27ccf0799b1d689838a018.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-server::integration::actions_test::a_caller_without_the_permission_is_refused_and_the_refusal_audited","name":"a_caller_without_the_permission_is_refused_and_the_refusal_audited","status":"passed","testResultsByEnv":{"default":"e2e4f62bb8187325ce9d594567c0e273"}}

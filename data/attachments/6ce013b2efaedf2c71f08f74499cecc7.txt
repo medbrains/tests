@@ -1,0 +1,9 @@
+CRAWLED front_office_staff /home []
+CRAWLED front_office_staff /dashboard []
+CRAWLED front_office_staff /approvals []
+CRAWLED front_office_staff /health-pulse []
+CRAWLED front_office_staff /communications []
+CRAWLED front_office_staff /uhi-requests []
+CRAWLED front_office_staff /marketing []
+CRAWLED front_office_staff /admin/queues []
+ROBUSTNESS front_office_staff {"pages":8,"problems":[]}

@@ -1,0 +1,1 @@
+{"id":"e1536620afdec351d59da11dde1f3b60.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/lib/error-tracking-scrub.test.ts#error report scrubbing in the browser > drops query strings and record ids from URLs, keeps the route","name":"drops query strings and record ids from URLs, keeps the route","status":"passed","testResultsByEnv":{"default":"1e7c82de837cb025c3e24aa1a50da545"}}

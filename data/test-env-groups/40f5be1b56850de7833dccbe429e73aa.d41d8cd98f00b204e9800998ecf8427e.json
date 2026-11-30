@@ -1,0 +1,1 @@
+{"id":"40f5be1b56850de7833dccbe429e73aa.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/lib/sole-option.test.ts#soleOption > returns null when the form holds another value, so the picker shows it","name":"returns null when the form holds another value, so the picker shows it","status":"passed","testResultsByEnv":{"default":"936323435180b4b39e1776020a27a0e9"}}

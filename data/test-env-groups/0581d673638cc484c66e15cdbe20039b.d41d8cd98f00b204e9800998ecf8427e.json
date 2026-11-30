@@ -1,0 +1,1 @@
+{"id":"0581d673638cc484c66e15cdbe20039b.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/lib/release-name.test.ts#releaseName > treats a blank variable as unset rather than reporting an empty release","name":"treats a blank variable as unset rather than reporting an empty release","status":"passed","testResultsByEnv":{"default":"7e8173d0ed61e6ca6109c8c92375e1b4"}}

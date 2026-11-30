@@ -1,0 +1,1 @@
+{"id":"ed6286d3f5f50476d86771b4346f9082.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/components/Clinical/VitalsRecorder.weight.test.tsx#a baby's weight is kept to the gram > records 1.234 kg as 1.234, not rounded to 1.2","name":"records 1.234 kg as 1.234, not rounded to 1.2","status":"passed","testResultsByEnv":{"default":"bca3e36eafd68fb8b1a60113c36c2018"}}

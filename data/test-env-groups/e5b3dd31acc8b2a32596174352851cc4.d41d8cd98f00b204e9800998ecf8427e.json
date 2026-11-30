@@ -1,0 +1,1 @@
+{"id":"e5b3dd31acc8b2a32596174352851cc4.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/pages/billing/settings.test.tsx#billing settings when a read fails > still saves a GSTIN once the settings have loaded","name":"still saves a GSTIN once the settings have loaded","status":"passed","testResultsByEnv":{"default":"015ea8f8c38b13753c18bbf62764cd00"}}

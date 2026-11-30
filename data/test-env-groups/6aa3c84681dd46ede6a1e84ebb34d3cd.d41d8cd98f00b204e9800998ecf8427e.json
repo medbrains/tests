@@ -1,0 +1,1 @@
+{"id":"6aa3c84681dd46ede6a1e84ebb34d3cd.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/features/launcher/launcher.test.tsx#launcher access > shows a failed read as a failure, never as an empty launcher","name":"shows a failed read as a failure, never as an empty launcher","status":"passed","testResultsByEnv":{"default":"d7471e157846519af8910e0c10b33b1d"}}

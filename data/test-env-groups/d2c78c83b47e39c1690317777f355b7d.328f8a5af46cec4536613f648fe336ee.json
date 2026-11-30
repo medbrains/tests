@@ -1,1 +1,1 @@
-{"id":"d2c78c83b47e39c1690317777f355b7d.328f8a5af46cec4536613f648fe336ee","fullName":"crud/billing.spec.ts › Billing CRUD › invoice create → fetch","name":"invoice create → fetch","status":"skipped","testResultsByEnv":{"default":"82f526fd752e3197fb25dbf1d2fadd6d"}}
+{"id":"d2c78c83b47e39c1690317777f355b7d.328f8a5af46cec4536613f648fe336ee","fullName":"crud/billing.spec.ts › Billing CRUD › invoice create → fetch","name":"invoice create → fetch","status":"passed","testResultsByEnv":{"default":"556d8d034e83275f7dfc0f77664b4137"}}

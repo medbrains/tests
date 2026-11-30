@@ -1,1 +1,1 @@
-{"id":"f7d1a55d286cfbd0fe7fef57a50daf6a.039ed57fb698966fe6cd37775363237a","fullName":"scenarios/multi-role-journeys.spec.ts › UI journey — super_admin › can reach /billing","name":"can reach /billing","status":"skipped","testResultsByEnv":{"default":"96a1cc7a8377397d107a8ec48abd295a"}}
+{"id":"f7d1a55d286cfbd0fe7fef57a50daf6a.039ed57fb698966fe6cd37775363237a","fullName":"scenarios/multi-role-journeys.spec.ts › UI journey — super_admin › can reach /billing","name":"can reach /billing","status":"passed","testResultsByEnv":{"default":"b6fa1e6aed830a449e20f6611771b13b"}}

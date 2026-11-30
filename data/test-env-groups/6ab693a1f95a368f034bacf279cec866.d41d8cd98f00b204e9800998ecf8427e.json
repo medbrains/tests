@@ -1,0 +1,1 @@
+{"id":"6ab693a1f95a368f034bacf279cec866.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/pages/opd/vitals-thresholds.test.ts#bloodPressureGrade > leaves one word when the two rules agree or only one fires","name":"leaves one word when the two rules agree or only one fires","status":"passed","testResultsByEnv":{"default":"ca54c89acf7dd13f0cdad9e3eeb714a4"}}

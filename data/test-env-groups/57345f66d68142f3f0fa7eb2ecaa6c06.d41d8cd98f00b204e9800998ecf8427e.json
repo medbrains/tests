@@ -1,0 +1,1 @@
+{"id":"57345f66d68142f3f0fa7eb2ecaa6c06.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/pages/pharmacy/pos-checkout.test.ts#posTotals > uses each drug's own GST rate, never a flat 5%","name":"uses each drug's own GST rate, never a flat 5%","status":"passed","testResultsByEnv":{"default":"17e19ecc7785c3f7318a01fad36c12d5"}}

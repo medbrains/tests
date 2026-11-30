@@ -1,0 +1,1 @@
+{"id":"cf1968a06a7e5e4a331bbf0f4153af61.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/test/permission-store.test.ts#permission-store > hasPermission > returns false when the code is not granted","name":"returns false when the code is not granted","status":"passed","testResultsByEnv":{"default":"efbbaf78f977aed8eb5b32a597db435a"}}

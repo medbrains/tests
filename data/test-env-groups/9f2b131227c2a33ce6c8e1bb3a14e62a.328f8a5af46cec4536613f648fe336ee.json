@@ -1,1 +1,1 @@
-{"id":"9f2b131227c2a33ce6c8e1bb3a14e62a.328f8a5af46cec4536613f648fe336ee","fullName":"crud/billing.spec.ts › Billing CRUD › 404 on unknown invoice","name":"404 on unknown invoice","status":"skipped","testResultsByEnv":{"default":"f69810eac6c94b70ec522a5a7f147692"}}
+{"id":"9f2b131227c2a33ce6c8e1bb3a14e62a.328f8a5af46cec4536613f648fe336ee","fullName":"crud/billing.spec.ts › Billing CRUD › 404 on unknown invoice","name":"404 on unknown invoice","status":"passed","testResultsByEnv":{"default":"0f85da329b5372666bd0ca98461d3f2a"}}

@@ -1,0 +1,1 @@
+{"id":"cfecc01ee07f016fd0bf6359b3c91174.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/test/permission-store.test.ts#permission-store > hasPermission > returns true when the code is in the user's permissions","name":"returns true when the code is in the user's permissions","status":"passed","testResultsByEnv":{"default":"f27d357a88005b98f657d74418c05de5"}}

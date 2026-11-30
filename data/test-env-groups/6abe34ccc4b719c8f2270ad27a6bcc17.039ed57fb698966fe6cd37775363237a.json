@@ -1,1 +1,1 @@
-{"id":"6abe34ccc4b719c8f2270ad27a6bcc17.039ed57fb698966fe6cd37775363237a","fullName":"scenarios/multi-role-journeys.spec.ts › UI journey — super_admin › can reach /pharmacy","name":"can reach /pharmacy","status":"skipped","testResultsByEnv":{"default":"9447f9d1a6e630f080a0ed1cc3baf694"}}
+{"id":"6abe34ccc4b719c8f2270ad27a6bcc17.039ed57fb698966fe6cd37775363237a","fullName":"scenarios/multi-role-journeys.spec.ts › UI journey — super_admin › can reach /pharmacy","name":"can reach /pharmacy","status":"passed","testResultsByEnv":{"default":"194b2e996af90eff5e5a83c6e7c28abb"}}

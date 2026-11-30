@@ -1,0 +1,1 @@
+{"id":"e67b371971a3ac810cb3704127fc34e9.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/components/Patient/opd-number-row.test.ts#what registration sends for the OPD number > never sends a date for a per-visit number","name":"never sends a date for a per-visit number","status":"passed","testResultsByEnv":{"default":"d20ea9f5e867cc83d424e8bf10b4eedb"}}

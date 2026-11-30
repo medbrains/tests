@@ -1,1 +1,1 @@
-{"id":"f20ecf2107f15da2985c6b9e5eeb6fae.328f8a5af46cec4536613f648fe336ee","fullName":"crud/blood-bank.spec.ts › Blood Bank CRUD › 404 on unknown donor","name":"404 on unknown donor","status":"skipped","testResultsByEnv":{"default":"c9f38c95f5206a2cde92c9658ee0a1df"}}
+{"id":"f20ecf2107f15da2985c6b9e5eeb6fae.328f8a5af46cec4536613f648fe336ee","fullName":"crud/blood-bank.spec.ts › Blood Bank CRUD › 404 on unknown donor","name":"404 on unknown donor","status":"passed","testResultsByEnv":{"default":"8e3a7b22f06542bd5d14e2c216b573b3"}}
