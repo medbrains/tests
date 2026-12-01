@@ -1,0 +1,1 @@
+{"id":"55c47fb1470afd7e9a57e6d977eae19b.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-server::integration::tenant_settings_upsert_test::an_ai_provider_or_model_address_outside_the_rules_is_refused","name":"an_ai_provider_or_model_address_outside_the_rules_is_refused","status":"passed","testResultsByEnv":{"default":"ca3cb1cb2d1c314e7c75922d167339c3"}}
