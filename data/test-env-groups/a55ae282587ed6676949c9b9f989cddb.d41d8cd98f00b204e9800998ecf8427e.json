@@ -1,1 +1,1 @@
-{"id":"a55ae282587ed6676949c9b9f989cddb.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-identity::sso_link::tests::only_a_kanidm_uuid_is_a_subject","name":"only_a_kanidm_uuid_is_a_subject","status":"passed","testResultsByEnv":{"default":"c0d62543dc65c8fa37c9645b8f1587ab"}}
+{"id":"a55ae282587ed6676949c9b9f989cddb.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-identity::sso_link::tests::only_a_kanidm_uuid_is_a_subject","name":"only_a_kanidm_uuid_is_a_subject","status":"passed","testResultsByEnv":{"default":"d8090cede24e5b609399d49a7fc30c88"}}

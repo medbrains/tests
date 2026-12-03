@@ -1,0 +1,1 @@
+{"id":"b448d6de95377ccd910dbe1871ac1a18.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/pages/opd/open-visit-steps.test.ts#nextOpenVisitStep > opens a started or finished visit and refuses a no-show","name":"opens a started or finished visit and refuses a no-show","status":"passed","testResultsByEnv":{"default":"90270b25b77c452b85fe370f7c3aaf29"}}

@@ -1,0 +1,1 @@
+{"id":"7a9d89f029901065d881cb0f8d43c26c.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/pages/opd/open-visit-steps.test.ts#runOpenVisit > stops at the first refusal and does not start after a failed call","name":"stops at the first refusal and does not start after a failed call","status":"passed","testResultsByEnv":{"default":"1701cd03689c181ac4ec77cd29412e16"}}
