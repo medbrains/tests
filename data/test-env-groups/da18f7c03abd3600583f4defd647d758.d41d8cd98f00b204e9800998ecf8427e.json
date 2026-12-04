@@ -1,0 +1,1 @@
+{"id":"da18f7c03abd3600583f4defd647d758.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/pages/opd/visit-tab-panels.test.tsx#isVisitTabAllowed > leaves a tab with no established code ungated rather than guessed","name":"leaves a tab with no established code ungated rather than guessed","status":"passed","testResultsByEnv":{"default":"a9b12d2a8f48274ea5a47df00fc979dd"}}

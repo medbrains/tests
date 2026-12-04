@@ -1,0 +1,1 @@
+{"id":"a68ff0fb1c5666726bb61e4668b1f980.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/components/ConfigTransferButtons.test.ts#readConfigBundle > refuses a .json file that is not JSON without the parser's wording","name":"refuses a .json file that is not JSON without the parser's wording","status":"passed","testResultsByEnv":{"default":"fa4d6c0e53ef4687e2382dfa2d90db7f"}}

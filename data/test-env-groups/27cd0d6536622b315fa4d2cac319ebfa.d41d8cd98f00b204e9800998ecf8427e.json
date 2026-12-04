@@ -1,1 +1,1 @@
-{"id":"27cd0d6536622b315fa4d2cac319ebfa.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-server::integration::query_budget_test::invoice_list_is_flat","name":"invoice_list_is_flat","status":"passed","testResultsByEnv":{"default":"67e6af1cc09f64d007c8365e1629c9d5"}}
+{"id":"27cd0d6536622b315fa4d2cac319ebfa.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-server::integration::query_budget_test::invoice_list_is_flat","name":"invoice_list_is_flat","status":"passed","testResultsByEnv":{"default":"2fb8cb555fba6a3fbe7103e8e5e821a9"}}
