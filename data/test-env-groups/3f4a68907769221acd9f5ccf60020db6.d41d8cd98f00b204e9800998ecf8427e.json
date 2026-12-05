@@ -1,1 +1,1 @@
-{"id":"3f4a68907769221acd9f5ccf60020db6.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-server-core::middleware::api_key::tests::ordinary_endpoints_stay_open","name":"ordinary_endpoints_stay_open","status":"passed","testResultsByEnv":{"default":"d85497cfea27664c0a6953d1f188ba1e"}}
+{"id":"3f4a68907769221acd9f5ccf60020db6.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-server-core::middleware::api_key::tests::ordinary_endpoints_stay_open","name":"ordinary_endpoints_stay_open","status":"passed","testResultsByEnv":{"default":"0ea672faa663416f21af762bef929ae5"}}
