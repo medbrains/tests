@@ -1,8 +1,0 @@
-CRAWLED pharmacist /home []
-CRAWLED pharmacist /dashboard [{"page":"/dashboard","what":"blank page"}]
-CRAWLED pharmacist /approvals []
-CRAWLED pharmacist /health-pulse []
-CRAWLED pharmacist /regulatory []
-CRAWLED pharmacist /admin/documents []
-CRAWLED pharmacist /admin/knowledge-changes []
-ROBUSTNESS pharmacist {"pages":7,"problems":[{"page":"/dashboard","what":"blank page"}]}
