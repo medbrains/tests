@@ -1,1 +1,1 @@
-{"id":"6b3404081541e62559b97659af111b04.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-core::jwt_signer::local_ed25519::tests::sign_and_verify_roundtrip","name":"sign_and_verify_roundtrip","status":"passed","testResultsByEnv":{"default":"0c885b903c3ac638ce9daab80bd25560"}}
+{"id":"6b3404081541e62559b97659af111b04.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-core::jwt_signer::local_ed25519::tests::sign_and_verify_roundtrip","name":"sign_and_verify_roundtrip","status":"passed","testResultsByEnv":{"default":"58d9300202423e518780391f77bc8050"}}
