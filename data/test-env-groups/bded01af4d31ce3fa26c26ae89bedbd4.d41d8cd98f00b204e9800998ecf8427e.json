@@ -1,0 +1,1 @@
+{"id":"bded01af4d31ce3fa26c26ae89bedbd4.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-os-test::bin/medbrains-os-test::setup::tests::secret_is_unspaced_and_padded_and_absent_when_setup_asks_none","name":"secret_is_unspaced_and_padded_and_absent_when_setup_asks_none","status":"passed","testResultsByEnv":{"default":"40c6f738e6ad05f2e8a50ea6630f3d9a"}}

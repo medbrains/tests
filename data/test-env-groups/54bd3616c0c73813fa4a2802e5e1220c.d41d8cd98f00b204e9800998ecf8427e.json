@@ -1,0 +1,1 @@
+{"id":"54bd3616c0c73813fa4a2802e5e1220c.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-auth::logout_tests::admin_force_logout_preserves_caller_cookies_and_site_data","name":"admin_force_logout_preserves_caller_cookies_and_site_data","status":"passed","testResultsByEnv":{"default":"48ffb3b424a6a929df318a72f4f1a8ae"}}

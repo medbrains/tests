@@ -1,0 +1,1 @@
+{"id":"1c48ef9ddb87d0fa37556a6fcfb7cb53.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-server::integration::nhcx_conformance_test::nhas_claim_query_is_not_an_approval_and_its_rejection_is_recorded","name":"nhas_claim_query_is_not_an_approval_and_its_rejection_is_recorded","status":"passed","testResultsByEnv":{"default":"80c8e75cc646379d77ac98dad82caa4c"}}

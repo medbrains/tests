@@ -1,0 +1,1 @@
+{"id":"eddda2a11d953b00c0185d6e1649b725.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/components/ui/FreshnessBanner.test.tsx#WaitingOnBadge > stays quiet and non-interactive when count is 0","name":"stays quiet and non-interactive when count is 0","status":"passed","testResultsByEnv":{"default":"be50506c8c7323088fd2752bbab0b294"}}

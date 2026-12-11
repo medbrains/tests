@@ -1,0 +1,1 @@
+{"id":"5d9ff3d457e13c01e6603fbdaaf7fce5.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/components/ui/ClinicalAlert.test.tsx#ClinicalAlert > syncs warning override state when selectedReason prop changes or clears","name":"syncs warning override state when selectedReason prop changes or clears","status":"passed","testResultsByEnv":{"default":"b512b18770171e1e5be50cb75bcbaa03"}}

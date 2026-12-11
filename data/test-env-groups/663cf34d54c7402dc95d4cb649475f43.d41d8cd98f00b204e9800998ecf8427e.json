@@ -1,0 +1,1 @@
+{"id":"663cf34d54c7402dc95d4cb649475f43.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/components/Signatures/SignRecordButton.test.tsx#SignRecordButton > hides for non-authors and disables when signable types fail","name":"hides for non-authors and disables when signable types fail","status":"passed","testResultsByEnv":{"default":"6591a36caa77866e028d93f5107f82b1"}}

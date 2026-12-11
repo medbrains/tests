@@ -1,0 +1,1 @@
+{"id":"cdbc682ecf6ec6f115a07a95cc58037b.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-proxy::bin/medbrains-proxy::security_headers::tests::emits_isolation_csp_and_trusted_types_for_html_pdf_and_turnstile","name":"emits_isolation_csp_and_trusted_types_for_html_pdf_and_turnstile","status":"passed","testResultsByEnv":{"default":"f38c1c082dc887de58c13af47c44c9ce"}}

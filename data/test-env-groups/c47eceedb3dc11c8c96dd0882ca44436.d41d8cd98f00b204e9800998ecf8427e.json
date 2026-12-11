@@ -1,0 +1,1 @@
+{"id":"c47eceedb3dc11c8c96dd0882ca44436.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-kernel::config_schema_test::audit_payload_redacts_secrets_and_policy_snapshot_pins_rules","name":"audit_payload_redacts_secrets_and_policy_snapshot_pins_rules","status":"passed","testResultsByEnv":{"default":"7af5f0e2a806431db08da1d476c1bf67"}}

@@ -1,0 +1,1 @@
+{"id":"22c1089e562e20fbfa98b0d69ed4a666.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/components/ui/FreshnessBanner.test.tsx#FreshnessBanner > shows last verified snapshot HH:MM and calls onRetry when stale","name":"shows last verified snapshot HH:MM and calls onRetry when stale","status":"passed","testResultsByEnv":{"default":"cc4a13b806c93afedd3a92af41a259c1"}}

@@ -1,0 +1,297 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: journeys/exam-finding-site.spec.ts >> a doctor records a finding at a site picked on the body
+- Location: e2e/journeys/exam-finding-site.spec.ts:11:1
+
+# Error details
+
+```
+Test timeout of 120000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=f1e1]:
+  - generic [ref=f1e3]:
+    - banner [ref=f1e4]:
+      - generic [ref=f1e5]:
+        - paragraph [ref=f1e9] [cursor=pointer]: MedBrains HMS
+        - generic [ref=f1e10]:
+          - separator [ref=f1e11]
+          - button "Search... ⌘K" [ref=f1e12] [cursor=pointer]:
+            - generic [ref=f1e13]:
+              - paragraph [ref=f1e19]: Search...
+              - generic [ref=f1e20]: ⌘K
+          - button "Help" [ref=f1e21] [cursor=pointer]
+          - button "Notes" [ref=f1e26] [cursor=pointer]
+          - button "Notifications" [ref=f1e32] [cursor=pointer]
+          - generic [ref=f1e37] [cursor=pointer]:
+            - checkbox "Switch to dark mode"
+          - button "Language" [ref=f1e48] [cursor=pointer]
+          - separator [ref=f1e56]
+          - generic [ref=f1e57] [cursor=pointer]:
+            - generic [ref=f1e58]: E
+            - generic [ref=f1e60]:
+              - paragraph [ref=f1e61]: E2E Doctor mxjahec8
+              - paragraph [ref=f1e62]: doctor
+    - navigation [ref=f1e63]:
+      - generic [ref=f1e66]:
+        - generic [ref=f1e67]:
+          - link "All apps" [ref=f1e68] [cursor=pointer]:
+            - /url: /home
+          - separator
+        - generic [ref=f1e74]:
+          - link "OPD Queue" [ref=f1e75] [cursor=pointer]:
+            - /url: /opd
+            - generic [aria-hidden] [ref=f1e77]: OPD
+          - link "Telemedicine" [ref=f1e78] [cursor=pointer]:
+            - /url: /telemedicine
+            - generic [aria-hidden] [ref=f1e80]: Tel
+          - link "Doctor Sign-offs" [ref=f1e81] [cursor=pointer]:
+            - /url: /doctor/signoffs
+            - generic [aria-hidden] [ref=f1e83]: Sig
+          - link "Chronic Care" [ref=f1e84] [cursor=pointer]:
+            - /url: /chronic-care
+            - generic [aria-hidden] [ref=f1e86]: CC
+          - link "Doctor Schedules" [ref=f1e87] [cursor=pointer]:
+            - /url: /admin/doctor-schedules
+            - generic [aria-hidden] [ref=f1e89]: DS
+      - generic [ref=f1e90]:
+        - separator
+        - button "Expand" [ref=f1e92] [cursor=pointer]
+        - paragraph [ref=f1e98]: v3.36.0
+    - main [ref=f1e99]:
+      - alert "Part of this page didn't load" [ref=f1e100]:
+        - generic [ref=f1e106]:
+          - generic [ref=f1e107]: Part of this page didn't load
+          - generic [ref=f1e109]:
+            - text: Unexpected token '<', "<!doctype "... is not valid JSON
+            - button "Retry" [ref=f1e110] [cursor=pointer]
+      - navigation "Breadcrumb" [ref=f1e118]:
+        - list [ref=f1e119]:
+          - listitem [ref=f1e120]:
+            - link "OPD Queue" [ref=f1e121] [cursor=pointer]:
+              - /url: /opd
+            - generic [aria-hidden] [ref=f1e122]: /
+          - listitem [ref=f1e123]:
+            - link "Encounters" [ref=f1e124] [cursor=pointer]:
+              - /url: /opd/encounters
+            - generic [aria-hidden] [ref=f1e125]: /
+          - listitem [ref=f1e126]:
+            - generic [ref=f1e127]: OPD Visit
+      - generic [ref=f1e129]:
+        - generic [ref=f1e130]:
+          - generic [ref=f1e131]:
+            - paragraph [ref=f1e132]: OPD Visit
+            - generic [ref=f1e133]: open
+          - generic [ref=f1e135]:
+            - button "Print visit documents" [ref=f1e136] [cursor=pointer]
+            - button "Back to Queue" [ref=f1e142] [cursor=pointer]
+        - generic [ref=f1e149]:
+          - generic [ref=f1e150]:
+            - generic [ref=f1e151]:
+              - generic [aria-hidden] [ref=f1e152]: EP
+              - generic [ref=f1e153]:
+                - generic [ref=f1e154]: E2E1797012175015 Patient1797012175015
+                - generic [ref=f1e155]: UHID-00009 · 41y · male
+            - 'generic "Handoff state: Queued, waiting, in-progress, or handed off between hospital modules." [ref=f1e158]': No vitals on record
+          - region "Visit summary" [ref=f1e165]:
+            - generic [ref=f1e166]:
+              - paragraph [ref=f1e170]: Allergies
+              - paragraph [ref=f1e171]: None recorded
+            - generic [ref=f1e172]:
+              - paragraph [ref=f1e177]: Vitals
+              - paragraph [ref=f1e178]: No vitals yet
+            - generic [ref=f1e179]:
+              - paragraph [ref=f1e185]: Diagnoses
+              - paragraph [ref=f1e186]: None
+            - generic [ref=f1e187]:
+              - paragraph [ref=f1e192]: Current medicines
+              - paragraph [ref=f1e193]: None in 90 days
+          - generic [ref=f1e195]:
+            - generic [ref=f1e196]:
+              - button "Patient" [ref=f1e198] [cursor=pointer]
+              - button "OPD" [ref=f1e206] [cursor=pointer]
+              - button "IPD" [ref=f1e215] [cursor=pointer]
+              - generic [ref=f1e223]:
+                - 'generic "Handoff state: Queued, waiting, in-progress, or handed off between hospital modules." [ref=f1e224]': Waiting on event
+                - button "Pharmacy" [disabled] [ref=f1e227]
+            - generic [ref=f1e234]:
+              - button "Order Basket" [ref=f1e235] [cursor=pointer]
+              - button "Lab" [ref=f1e244] [cursor=pointer]
+              - button "Imaging" [ref=f1e250] [cursor=pointer]
+              - button "Actions" [ref=f1e257] [cursor=pointer]
+              - 'generic "Stop check: Safety, consent, regulatory, permission, or cleanup attention is needed before flow continues." [ref=f1e268]': 3/4 ready
+          - generic [ref=f1e271]:
+            - generic [ref=f1e273]:
+              - tablist [ref=f1e274]:
+                - tab "Consultation" [ref=f1e275] [cursor=pointer]
+                - tab "Vitals" [ref=f1e280] [cursor=pointer]
+                - tab "Prescriptions" [ref=f1e286] [cursor=pointer]
+                - tab "Diagnoses" [ref=f1e292] [cursor=pointer]
+                - tab "Investigations" [ref=f1e297] [cursor=pointer]
+                - tab "History" [ref=f1e302] [cursor=pointer]
+                - tab "Physical Exam" [selected] [ref=f1e308] [cursor=pointer]
+              - button "More (13)" [ref=f1e316] [cursor=pointer]
+            - tabpanel "Physical Exam" [ref=f1e323]:
+              - generic [ref=f1e324]:
+                - paragraph [ref=f1e325]: Not recorded yet — what you enter starts your consultation note.
+                - generic [ref=f1e326]:
+                  - paragraph [ref=f1e327]: Physical Examination
+                  - generic [ref=f1e328]:
+                    - generic [ref=f1e329]: General Appearance
+                    - textbox "General Appearance" [ref=f1e331]:
+                      - /placeholder: Alert, oriented, no acute distress...
+                  - generic [ref=f1e332]:
+                    - generic [ref=f1e333]:
+                      - generic [ref=f1e334]: HEENT
+                      - textbox "HEENT" [ref=f1e336]:
+                        - /placeholder: Head, eyes, ears, nose, throat findings...
+                    - generic [ref=f1e337]:
+                      - generic [ref=f1e338]: Neck
+                      - textbox "Neck" [ref=f1e340]:
+                        - /placeholder: Thyroid, lymph nodes, JVP...
+                    - generic [ref=f1e341]:
+                      - generic [ref=f1e342]: Cardiovascular
+                      - textbox "Cardiovascular" [ref=f1e344]:
+                        - /placeholder: Heart sounds, murmurs, peripheral pulses...
+                    - generic [ref=f1e345]:
+                      - generic [ref=f1e346]: Respiratory
+                      - textbox "Respiratory" [ref=f1e348]:
+                        - /placeholder: Breath sounds, percussion, chest expansion...
+                    - generic [ref=f1e349]:
+                      - generic [ref=f1e350]: Abdomen
+                      - textbox "Abdomen" [ref=f1e352]:
+                        - /placeholder: Tenderness, organomegaly, bowel sounds...
+                    - generic [ref=f1e353]:
+                      - generic [ref=f1e354]: Musculoskeletal
+                      - textbox "Musculoskeletal" [ref=f1e356]:
+                        - /placeholder: ROM, deformity, swelling, tenderness...
+                    - generic [ref=f1e357]:
+                      - generic [ref=f1e358]: Neurological
+                      - textbox "Neurological" [ref=f1e360]:
+                        - /placeholder: Cranial nerves, reflexes, motor, sensory...
+                    - generic [ref=f1e361]:
+                      - generic [ref=f1e362]: Skin
+                      - textbox "Skin" [ref=f1e364]:
+                        - /placeholder: Lesions, rash, color, turgor...
+                    - generic [ref=f1e365]:
+                      - generic [ref=f1e366]: Extremities
+                      - textbox "Extremities" [ref=f1e368]:
+                        - /placeholder: Edema, cyanosis, clubbing...
+                    - generic [ref=f1e369]:
+                      - generic [ref=f1e370]: Genitourinary
+                      - textbox "Genitourinary" [ref=f1e372]:
+                        - /placeholder: If examined...
+                    - generic [ref=f1e373]:
+                      - generic [ref=f1e374]: Psychiatric
+                      - textbox "Psychiatric" [ref=f1e376]:
+                        - /placeholder: Mood, affect, thought process...
+                  - generic [ref=f1e377]:
+                    - paragraph [ref=f1e378]: Findings by site
+                    - paragraph [ref=f1e379]: No site findings recorded.
+                    - generic [ref=f1e380]:
+                      - generic [ref=f1e381]:
+                        - generic [ref=f1e382]:
+                          - generic [ref=f1e383]: Site
+                          - textbox "Site" [ref=f1e385]:
+                            - /placeholder: e.g. Right iliac fossa
+                        - button "Pick site on the body" [ref=f1e386] [cursor=pointer]:
+                          - generic [ref=f1e387]: Pick on body
+                      - generic [ref=f1e398]:
+                        - generic [ref=f1e399]: Finding
+                        - textbox "Finding" [ref=f1e401]:
+                          - /placeholder: e.g. Tender, guarding
+                      - button "Add finding" [disabled] [ref=f1e402]
+  - dialog [ref=f1e406]:
+    - banner [ref=f1e407]:
+      - heading "Pick site" [level=2] [ref=f1e408]
+      - button "Close" [active] [ref=f1e409] [cursor=pointer]
+    - generic [ref=f1e413]:
+      - generic [ref=f1e414]:
+        - generic [ref=f1e415]: Find a region or structure
+        - combobox "Find a region or structure" [disabled] [ref=f1e417]
+      - generic "Body systems shown" [ref=f1e418]:
+        - generic [ref=f1e419]:
+          - checkbox "Body surface"
+          - generic [ref=f1e420] [cursor=pointer]: Body surface
+        - generic [ref=f1e422]:
+          - checkbox "Skeleton" [checked]
+          - generic [ref=f1e423] [cursor=pointer]: Skeleton
+        - generic [ref=f1e428]:
+          - checkbox "Muscles" [checked]
+          - generic [ref=f1e429] [cursor=pointer]: Muscles
+        - generic [ref=f1e434]:
+          - checkbox "Nerves"
+          - generic [ref=f1e435] [cursor=pointer]: Nerves
+        - generic [ref=f1e437]:
+          - checkbox "Arteries"
+          - generic [ref=f1e438] [cursor=pointer]: Arteries
+        - generic [ref=f1e440]:
+          - checkbox "Veins"
+          - generic [ref=f1e441] [cursor=pointer]: Veins
+        - generic [ref=f1e443]:
+          - checkbox "Heart"
+          - generic [ref=f1e444] [cursor=pointer]: Heart
+        - generic [ref=f1e446]:
+          - checkbox "Respiratory"
+          - generic [ref=f1e447] [cursor=pointer]: Respiratory
+        - generic [ref=f1e449]:
+          - checkbox "Digestive"
+          - generic [ref=f1e450] [cursor=pointer]: Digestive
+        - generic [ref=f1e452]:
+          - checkbox "Urinary"
+          - generic [ref=f1e453] [cursor=pointer]: Urinary
+        - generic [ref=f1e455]:
+          - checkbox "Reproductive"
+          - generic [ref=f1e456] [cursor=pointer]: Reproductive
+        - generic [ref=f1e458]:
+          - checkbox "Lymphatic"
+          - generic [ref=f1e459] [cursor=pointer]: Lymphatic
+        - generic [ref=f1e461]:
+          - checkbox "Endocrine"
+          - generic [ref=f1e462] [cursor=pointer]: Endocrine
+        - generic [ref=f1e464]:
+          - checkbox "Sensory organs"
+          - generic [ref=f1e465] [cursor=pointer]: Sensory organs
+        - generic [ref=f1e467]:
+          - checkbox "Connective tissue"
+          - generic [ref=f1e468] [cursor=pointer]: Connective tissue
+      - alert "The body model is unavailable" [ref=f1e470]:
+        - generic [ref=f1e475]:
+          - generic [ref=f1e476]: The body model is unavailable
+          - generic [ref=f1e478]: It could not be loaded. Use the search above, or close this and type the site.
+      - radiogroup "Side" [ref=f1e479]:
+        - generic [ref=f1e481]:
+          - radio "Left"
+          - generic [ref=f1e482] [cursor=pointer]: Left
+        - generic [ref=f1e483]:
+          - radio "Right"
+          - generic [ref=f1e484] [cursor=pointer]: Right
+        - generic [ref=f1e485]:
+          - radio "Both"
+          - generic [ref=f1e486] [cursor=pointer]: Both
+        - generic [ref=f1e487]:
+          - radio "Midline"
+          - generic [ref=f1e488] [cursor=pointer]: Midline
+        - generic [ref=f1e489]:
+          - radio "Not stated" [checked]
+          - generic [ref=f1e490] [cursor=pointer]: Not stated
+      - generic [ref=f1e491]:
+        - paragraph [ref=f1e492]: Nothing selected yet
+        - generic [ref=f1e493]:
+          - button "Cancel" [ref=f1e494] [cursor=pointer]
+          - button "Use this site" [disabled] [ref=f1e497]
+      - paragraph [ref=f1e500]:
+        - text: "Reference adult anatomy for pointing, not for diagnosis. Anatomy data: BodyParts3D © DBCLS,"
+        - link "CC BY 4.0" [ref=f1e501] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by/4.0/
+        - text: ", via human-atlas."
+```

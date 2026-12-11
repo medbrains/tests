@@ -1,0 +1,1 @@
+{"id":"8b8a262438dffd179b910b704603f0c8.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-print-data::amount_words::tests::an_amount_that_cannot_be_read_fails_instead_of_printing_zero","name":"an_amount_that_cannot_be_read_fails_instead_of_printing_zero","status":"passed","testResultsByEnv":{"default":"cff08092ad9d68a586116709ddb391b0"}}
