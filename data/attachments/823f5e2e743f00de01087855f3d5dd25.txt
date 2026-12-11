@@ -1,3 +1,0 @@
-[slot 1] [seed] created=0 reused=7 failed=0
-[slot 0] [seed] created=1 reused=0 failed=6
-[slot 2] [seed] created=1 reused=0 failed=6

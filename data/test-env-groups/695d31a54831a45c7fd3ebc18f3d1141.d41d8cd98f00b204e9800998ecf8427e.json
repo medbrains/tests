@@ -1,1 +1,0 @@
-{"id":"695d31a54831a45c7fd3ebc18f3d1141.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-db::tenant_conn::group_scope_does_not_survive_the_connection_being_released","name":"group_scope_does_not_survive_the_connection_being_released","status":"passed","testResultsByEnv":{"default":"c0c0918778a8a642c3fc6649df2c36e6"}}

@@ -1,1 +1,1 @@
-{"id":"9649336cf0281d196f3b8afb8f03361b.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/pages/kiosk/kiosk-session.test.ts#isScannable > rejects whitespace only","name":"rejects whitespace only","status":"passed","testResultsByEnv":{"default":"001c14759b7cf8a5b99ed5d129c89849"}}
+{"id":"9649336cf0281d196f3b8afb8f03361b.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/pages/kiosk/kiosk-session.test.ts#isScannable > rejects whitespace only","name":"rejects whitespace only","status":"passed","testResultsByEnv":{"default":"55a362a235404016277b4ab2c80dbfd0"}}

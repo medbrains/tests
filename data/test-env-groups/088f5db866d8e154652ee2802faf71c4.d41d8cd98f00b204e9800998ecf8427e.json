@@ -1,0 +1,1 @@
+{"id":"088f5db866d8e154652ee2802faf71c4.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/pages/billing/billing-fixes.test.ts#billing tab validation & helpers > restricts insurance scheme types to the 6 Postgres enum values","name":"restricts insurance scheme types to the 6 Postgres enum values","status":"passed","testResultsByEnv":{"default":"02a0cdda1139f4573196d31f2769874c"}}

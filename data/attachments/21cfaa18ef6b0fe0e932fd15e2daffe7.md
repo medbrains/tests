@@ -1,0 +1,388 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: journeys/mlc-injuries.spec.ts >> a doctor records an injury on an MLC by its site on the body
+- Location: e2e/journeys/mlc-injuries.spec.ts:10:1
+
+# Error details
+
+```
+Test timeout of 120000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - paragraph [ref=e9] [cursor=pointer]: MedBrains HMS
+        - generic [ref=e10]:
+          - separator [ref=e11]
+          - button "Search... ⌘K" [ref=e12] [cursor=pointer]:
+            - generic [ref=e13]:
+              - paragraph [ref=e19]: Search...
+              - generic [ref=e20]: ⌘K
+          - button "Help" [ref=e21] [cursor=pointer]
+          - button "Notes" [ref=e26] [cursor=pointer]
+          - generic [ref=e31]:
+            - generic [ref=e32]: "1"
+            - button "Notifications" [ref=e33] [cursor=pointer]
+          - generic [ref=e38] [cursor=pointer]:
+            - checkbox "Switch to dark mode"
+          - button "Language" [ref=e49] [cursor=pointer]
+          - separator [ref=e57]
+          - generic [ref=e58] [cursor=pointer]:
+            - generic [ref=e59]: E
+            - generic [ref=e61]:
+              - paragraph [ref=e62]: E2E Super Admin mxit17bc
+              - paragraph [ref=e63]: super admin
+    - navigation [ref=e64]:
+      - generic [ref=e67]:
+        - generic [ref=e68]:
+          - heading "Emergency / Casualty" [level=2] [ref=e75]
+          - link "All apps" [ref=e76] [cursor=pointer]:
+            - /url: /home
+          - separator [ref=e84]
+        - generic [ref=e85]:
+          - link [ref=e86] [cursor=pointer]:
+            - /url: /emergency
+            - generic [aria-hidden] [ref=e89]: ER
+            - generic [ref=e90]: Emergency
+            - button "Add to favourites" [ref=e92]
+          - link [ref=e96] [cursor=pointer]:
+            - /url: /ambulance
+            - generic [aria-hidden] [ref=e99]: Amb
+            - generic [ref=e100]: Ambulance
+            - button "Add to favourites" [ref=e102]
+      - generic [ref=e106]:
+        - separator
+        - button "Collapse" [ref=e108] [cursor=pointer]:
+          - paragraph [ref=e113]: Collapse
+        - paragraph [ref=e115]: v3.36.0 · e738499 · Dec 11, 2026
+    - main [ref=e116]:
+      - alert "Part of this page didn't load" [ref=e117]:
+        - generic [ref=e123]:
+          - generic [ref=e124]: Part of this page didn't load
+          - generic [ref=e126]:
+            - text: Unexpected token '<', "<!doctype "... is not valid JSON
+            - button "Retry" [ref=e127] [cursor=pointer]
+      - navigation "Breadcrumb" [ref=e135]:
+        - list [ref=e136]:
+          - listitem [ref=e137]:
+            - generic [ref=e138]: Emergency
+      - generic [ref=e139]:
+        - generic [ref=e142]:
+          - generic [aria-hidden] [ref=e143]: ER
+          - generic [ref=e144]:
+            - heading "Emergency Department" [level=1] [ref=e145]
+            - paragraph [ref=e146]: ER visits, triage, MLC management, mass casualty
+        - generic [ref=e147]:
+          - tablist [ref=e149]:
+            - tab "ER Visits" [ref=e150] [cursor=pointer]
+            - tab "Triage Log" [ref=e157] [cursor=pointer]
+            - tab "Resuscitation" [ref=e163] [cursor=pointer]
+            - tab "Code Activations" [ref=e169] [cursor=pointer]
+            - tab "MLC Cases" [selected] [ref=e175] [cursor=pointer]
+            - tab "Mass Casualty" [ref=e183] [cursor=pointer]
+            - tab "Bays" [ref=e191] [cursor=pointer]
+          - generic "Emergency workflow" [ref=e198]:
+            - generic [ref=e199]:
+              - button "1 Arrival & Register" [ref=e201] [cursor=pointer]:
+                - generic [ref=e202]: "1"
+                - generic [ref=e203]: Arrival & Register
+              - button "2 Triage & ESI" [ref=e207] [cursor=pointer]:
+                - generic [ref=e208]: "2"
+                - generic [ref=e209]: Triage & ESI
+              - button "3 ER Bays" [ref=e213] [cursor=pointer]:
+                - generic [ref=e214]: "3"
+                - generic [ref=e215]: ER Bays
+              - button "4 Resuscitation" [ref=e219] [cursor=pointer]:
+                - generic [ref=e220]: "4"
+                - generic [ref=e221]: Resuscitation
+              - button "5 Code Activations" [ref=e225] [cursor=pointer]:
+                - generic [ref=e226]: "5"
+                - generic [ref=e227]: Code Activations
+            - generic [ref=e228]:
+              - button "New ER Visit" [ref=e229] [cursor=pointer]
+              - paragraph [ref=e236]: ER · 24×7 LIVE
+          - tabpanel "MLC Cases" [ref=e237]:
+            - generic [ref=e238]:
+              - generic [ref=e239]:
+                - button "MLC register summary" [ref=e240] [cursor=pointer]
+                - button "Register MLC Case" [ref=e248] [cursor=pointer]
+              - form "Police station contact" [ref=e254]:
+                - paragraph [ref=e255]: Police station contact for MLC intimations
+                - alert [ref=e256]:
+                  - generic [ref=e257]: No police contact is configured. Police intimations are recorded but not sent.
+                - generic [ref=e263]:
+                  - generic [ref=e264]:
+                    - generic [ref=e265]: Police station *
+                    - textbox "Police station" [ref=e267]
+                  - generic [ref=e268]:
+                    - generic [ref=e269]: SMS number
+                    - textbox "SMS number" [ref=e271]
+                  - generic [ref=e272]:
+                    - generic [ref=e273]: Email
+                    - textbox "Email" [ref=e275]
+                - button "Save police contact" [ref=e276] [cursor=pointer]
+              - table [ref=e281]:
+                - rowgroup [ref=e282]:
+                  - row [ref=e283]:
+                    - 'columnheader "MLC #" [ref=e284]'
+                    - columnheader "Patient" [ref=e286]
+                    - columnheader "Registered" [ref=e288]
+                    - columnheader "Type" [ref=e290]
+                    - columnheader "Status" [ref=e292]
+                    - 'columnheader "FIR #" [ref=e294]'
+                    - columnheader "Police Station" [ref=e296]
+                    - columnheader "POCSO" [ref=e298]
+                    - columnheader "Death" [ref=e300]
+                    - columnheader "Actions" [ref=e302]
+                - rowgroup [ref=e304]:
+                  - row [ref=e305]:
+                    - cell [ref=e306]:
+                      - paragraph [ref=e307]: MLC-000001
+                    - cell [ref=e308]:
+                      - generic [ref=e309]:
+                        - paragraph [ref=e310]: E2E1796982877272 Patient1796982877272
+                        - generic "Male patient" [ref=e311]: M
+                    - cell "12/11/2026, 9:54:36 AM" [ref=e317]
+                    - cell "Assault" [ref=e318]
+                    - cell "Registered" [ref=e321]
+                    - cell "—" [ref=e324]
+                    - cell "—" [ref=e325]
+                    - cell [ref=e326]
+                    - cell [ref=e327]
+                    - cell [ref=e328]:
+                      - generic [ref=e329]:
+                        - 'button "View MLC case MLC-000001: details and documents" [ref=e330] [cursor=pointer]'
+                        - button "Print MLC-000001" [ref=e335] [cursor=pointer]
+                        - button "Update MLC case MLC-000001" [ref=e341] [cursor=pointer]
+  - generic:
+    - dialog [ref=e347]:
+      - banner [ref=e348]:
+        - 'heading "MLC Case: MLC-000001" [level=2] [ref=e349]'
+        - button "Close" [ref=e350] [cursor=pointer]
+      - generic [ref=e354]:
+        - generic [ref=e355]:
+          - generic [ref=e356]:
+            - heading "MLC-000001" [level=5] [ref=e357]
+            - generic [ref=e358]: registered
+          - paragraph [ref=e361]: "Type: assault"
+          - paragraph [ref=e362]: "Registered: 12/11/2026, 9:54:36 AM"
+        - form "MLC examination record" [ref=e364]:
+          - paragraph [ref=e365]: Examination and incident
+          - generic [ref=e366]:
+            - generic [ref=e367]:
+              - generic [ref=e368]: Examining doctor
+              - textbox "Examining doctor" [ref=e375]:
+                - /placeholder: Select doctor...
+            - generic [ref=e376]:
+              - generic [ref=e377]: Examined at
+              - button "Examined at" [ref=e379] [cursor=pointer]
+            - generic [ref=e380]:
+              - generic [ref=e381]: Date and time of incident (alleged)
+              - button "Date and time of incident (alleged)" [ref=e383] [cursor=pointer]
+            - generic [ref=e384]:
+              - generic [ref=e385]: Place of incident
+              - textbox "Place of incident" [ref=e387]
+            - generic [ref=e388]:
+              - generic [ref=e389]: Weapon / object used (alleged)
+              - textbox "Weapon / object used (alleged)" [ref=e391]
+            - generic [ref=e392]:
+              - generic [ref=e393]: Police officer who brought / requisitioned
+              - textbox "Police officer who brought / requisitioned" [ref=e395]
+            - generic [ref=e396]:
+              - generic [ref=e397]: Officer's rank
+              - textbox "Officer's rank" [ref=e399]
+            - generic [ref=e400]:
+              - generic [ref=e401]: Police DD / GD number
+              - textbox "Police DD / GD number" [ref=e403]
+            - generic [ref=e404]:
+              - generic [ref=e405]: Samples handed over to
+              - textbox "Samples handed over to" [ref=e407]
+          - generic [ref=e408]:
+            - generic [ref=e409]: Condition on arrival
+            - textbox "Condition on arrival" [ref=e411]
+          - generic [ref=e412]:
+            - generic [ref=e413]: Treatment given
+            - textbox "Treatment given" [ref=e415]
+          - generic [ref=e416]:
+            - generic [ref=e417]: Condition at discharge / transfer
+            - textbox "Condition at discharge / transfer" [ref=e419]
+          - button "Save MLC record" [ref=e420] [cursor=pointer]
+        - generic [ref=e424]:
+          - paragraph [ref=e425]: Injuries
+          - alert "This didn't load" [ref=e428]:
+            - generic [ref=e434]:
+              - generic [ref=e435]: This didn't load
+              - generic [ref=e437]:
+                - text: Unexpected token '<', "<!doctype "... is not valid JSON
+                - button "Retry" [ref=e438] [cursor=pointer]
+          - form "Record an injury" [ref=e445]:
+            - generic [ref=e446]:
+              - generic [ref=e447]:
+                - generic [ref=e448]: Injury site *
+                - textbox "Injury site" [ref=e450]:
+                  - /placeholder: e.g. Left heel
+              - button "Pick injury site on the body" [ref=e451] [cursor=pointer]:
+                - generic [ref=e452]: Pick on body
+            - generic [ref=e463]:
+              - generic [ref=e464]:
+                - generic [ref=e465]: Type
+                - combobox "Type" [ref=e467] [cursor=pointer]: Abrasion
+              - generic [ref=e468]:
+                - generic [ref=e469]: Nature (opinion)
+                - combobox "Nature (opinion)" [ref=e471] [cursor=pointer]: Opinion reserved
+            - generic [ref=e472]:
+              - generic [ref=e473]:
+                - generic [ref=e474]: length (cm)
+                - generic [ref=e475]:
+                  - textbox "length (cm)" [ref=e476]
+                  - generic [ref=e478]:
+                    - button [aria-hidden] [ref=e479] [cursor=pointer]
+                    - button [aria-hidden] [ref=e482] [cursor=pointer]
+              - generic [ref=e485]:
+                - generic [ref=e486]: width (cm)
+                - generic [ref=e487]:
+                  - textbox "width (cm)" [ref=e488]
+                  - generic [ref=e490]:
+                    - button [aria-hidden] [ref=e491] [cursor=pointer]
+                    - button [aria-hidden] [ref=e494] [cursor=pointer]
+              - generic [ref=e497]:
+                - generic [ref=e498]: depth (cm)
+                - generic [ref=e499]:
+                  - textbox "depth (cm)" [ref=e500]
+                  - generic [ref=e502]:
+                    - button [aria-hidden] [ref=e503] [cursor=pointer]
+                    - button [aria-hidden] [ref=e506] [cursor=pointer]
+            - generic [ref=e509]:
+              - generic [ref=e510]:
+                - generic [ref=e511]: Probable age of injury
+                - textbox "Probable age of injury" [ref=e513]:
+                  - /placeholder: e.g. Fresh, 6–12 hours
+              - generic [ref=e514]:
+                - generic [ref=e515]: Probable weapon
+                - textbox "Probable weapon" [ref=e517]:
+                  - /placeholder: e.g. Hard and blunt object
+            - generic [ref=e518]:
+              - generic [ref=e519]: Description
+              - textbox "Description" [ref=e521]:
+                - /placeholder: Margins, colour, foreign body, direction…
+            - button "Record injury" [ref=e523] [cursor=pointer]
+        - generic [ref=e526]:
+          - button "SBAR Handover" [ref=e527] [cursor=pointer]
+          - button "Age Estimation" [ref=e534] [cursor=pointer]
+          - button "Add Court Summons" [ref=e542] [cursor=pointer]
+          - button "Police Intimation" [ref=e551] [cursor=pointer]
+          - button "Print MLC" [ref=e558] [cursor=pointer]
+          - button "Print MLC case" [ref=e566] [cursor=pointer]
+          - button "Reprint MLC" [ref=e572] [cursor=pointer]
+        - separator [ref=e580]
+        - generic [ref=e581]:
+          - generic [ref=e582]:
+            - heading "Police Intimations" [level=6] [ref=e583]
+            - generic [ref=e584]: 0 record(s)
+          - alert "This didn't load" [ref=e589]:
+            - generic [ref=e595]:
+              - generic [ref=e596]: This didn't load
+              - generic [ref=e598]:
+                - text: Unexpected token '<', "<!doctype "... is not valid JSON
+                - button "Retry" [ref=e599] [cursor=pointer]
+        - generic [ref=e606]:
+          - generic [ref=e607]:
+            - heading "Court Summons" [level=6] [ref=e608]
+            - generic [ref=e609]: 0 record(s)
+          - paragraph [ref=e611]: No court summons recorded.
+    - dialog [ref=e613]:
+      - banner [ref=e614]:
+        - heading "Pick injury site" [level=2] [ref=e615]
+        - button "Close" [active] [ref=e616] [cursor=pointer]
+      - generic [ref=e620]:
+        - generic [ref=e621]:
+          - generic [ref=e622]: Find a region or structure
+          - combobox "Find a region or structure" [disabled] [ref=e624]
+        - generic "Body systems shown" [ref=e625]:
+          - generic [ref=e626]:
+            - checkbox "Body surface"
+            - generic [ref=e627] [cursor=pointer]: Body surface
+          - generic [ref=e629]:
+            - checkbox "Skeleton" [checked]
+            - generic [ref=e630] [cursor=pointer]: Skeleton
+          - generic [ref=e635]:
+            - checkbox "Muscles" [checked]
+            - generic [ref=e636] [cursor=pointer]: Muscles
+          - generic [ref=e641]:
+            - checkbox "Nerves"
+            - generic [ref=e642] [cursor=pointer]: Nerves
+          - generic [ref=e644]:
+            - checkbox "Arteries"
+            - generic [ref=e645] [cursor=pointer]: Arteries
+          - generic [ref=e647]:
+            - checkbox "Veins"
+            - generic [ref=e648] [cursor=pointer]: Veins
+          - generic [ref=e650]:
+            - checkbox "Heart"
+            - generic [ref=e651] [cursor=pointer]: Heart
+          - generic [ref=e653]:
+            - checkbox "Respiratory"
+            - generic [ref=e654] [cursor=pointer]: Respiratory
+          - generic [ref=e656]:
+            - checkbox "Digestive"
+            - generic [ref=e657] [cursor=pointer]: Digestive
+          - generic [ref=e659]:
+            - checkbox "Urinary"
+            - generic [ref=e660] [cursor=pointer]: Urinary
+          - generic [ref=e662]:
+            - checkbox "Reproductive"
+            - generic [ref=e663] [cursor=pointer]: Reproductive
+          - generic [ref=e665]:
+            - checkbox "Lymphatic"
+            - generic [ref=e666] [cursor=pointer]: Lymphatic
+          - generic [ref=e668]:
+            - checkbox "Endocrine"
+            - generic [ref=e669] [cursor=pointer]: Endocrine
+          - generic [ref=e671]:
+            - checkbox "Sensory organs"
+            - generic [ref=e672] [cursor=pointer]: Sensory organs
+          - generic [ref=e674]:
+            - checkbox "Connective tissue"
+            - generic [ref=e675] [cursor=pointer]: Connective tissue
+        - alert "The body model is unavailable" [ref=e677]:
+          - generic [ref=e682]:
+            - generic [ref=e683]: The body model is unavailable
+            - generic [ref=e685]: It could not be loaded. Use the search above, or close this and type the site.
+        - radiogroup "Side" [ref=e686]:
+          - generic [ref=e688]:
+            - radio "Left"
+            - generic [ref=e689] [cursor=pointer]: Left
+          - generic [ref=e690]:
+            - radio "Right"
+            - generic [ref=e691] [cursor=pointer]: Right
+          - generic [ref=e692]:
+            - radio "Both"
+            - generic [ref=e693] [cursor=pointer]: Both
+          - generic [ref=e694]:
+            - radio "Midline"
+            - generic [ref=e695] [cursor=pointer]: Midline
+          - generic [ref=e696]:
+            - radio "Not stated" [checked]
+            - generic [ref=e697] [cursor=pointer]: Not stated
+        - generic [ref=e698]:
+          - paragraph [ref=e699]: Nothing selected yet
+          - generic [ref=e700]:
+            - button "Cancel" [ref=e701] [cursor=pointer]
+            - button "Use this site" [disabled] [ref=e704]
+        - paragraph [ref=e707]:
+          - text: "Reference adult anatomy for pointing, not for diagnosis. Anatomy data: BodyParts3D © DBCLS,"
+          - link "CC BY 4.0" [ref=e708] [cursor=pointer]:
+            - /url: https://creativecommons.org/licenses/by/4.0/
+          - text: ", via human-atlas."
+```

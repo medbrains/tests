@@ -1,1 +1,0 @@
-{"id":"fb27dfcd787b7af622834254c7a19d3a.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-it-security::authz_coverage_tests::every_db_handler_is_gated_or_self_scoped","name":"every_db_handler_is_gated_or_self_scoped","status":"passed","testResultsByEnv":{"default":"bb986bcff28b8069d2129dd0b57e47d2"}}

@@ -1,1 +1,0 @@
-{"id":"add126dba217bf620b21d87c1b2c8e7a.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-outbox::twilio_handler_test::sms_sends_basic_auth_and_idempotency_header","name":"sms_sends_basic_auth_and_idempotency_header","status":"passed","testResultsByEnv":{"default":"e107f9a650945f892bdcbde2912278d7"}}

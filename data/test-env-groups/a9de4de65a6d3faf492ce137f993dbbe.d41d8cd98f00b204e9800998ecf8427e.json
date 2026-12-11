@@ -1,0 +1,1 @@
+{"id":"a9de4de65a6d3faf492ce137f993dbbe.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/pages/control-plane/deploy-kit.test.ts#deploy-kit generator > sanitizes hospital names into safe RFC-1123 host slugs","name":"sanitizes hospital names into safe RFC-1123 host slugs","status":"passed","testResultsByEnv":{"default":"0e813c0d1eeffb5372fada4b91376937"}}

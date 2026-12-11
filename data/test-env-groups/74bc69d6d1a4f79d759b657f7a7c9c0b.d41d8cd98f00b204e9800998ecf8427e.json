@@ -1,0 +1,1 @@
+{"id":"74bc69d6d1a4f79d759b657f7a7c9c0b.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/pages/setup/deployment.test.tsx#DeploymentCostPage > navigates to /control-plane when studio view permission is held","name":"navigates to /control-plane when studio view permission is held","status":"passed","testResultsByEnv":{"default":"596e088713b95c2864496ecc69814b7e"}}

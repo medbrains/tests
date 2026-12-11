@@ -1,0 +1,1 @@
+{"id":"e6609466531fc14989e8d884e3419e15.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/components/Clinical/rx-instructions-i18n.test.ts#rx-instructions-i18n > parses structured v1 instruction JSON without leaking raw JSON","name":"parses structured v1 instruction JSON without leaking raw JSON","status":"passed","testResultsByEnv":{"default":"7359b4e1c5d471ad1c9e9ea1ef0f62a0"}}
