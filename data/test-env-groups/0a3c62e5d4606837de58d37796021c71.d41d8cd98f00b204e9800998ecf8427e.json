@@ -1,1 +1,1 @@
-{"id":"0a3c62e5d4606837de58d37796021c71.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-outbox::twilio_handler_test::sms_2xx_returns_sid","name":"sms_2xx_returns_sid","status":"passed","testResultsByEnv":{"default":"78840ce297ee7bfd4ab500d6ebcb3b82"}}
+{"id":"0a3c62e5d4606837de58d37796021c71.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-outbox::twilio_handler_test::sms_2xx_returns_sid","name":"sms_2xx_returns_sid","status":"passed","testResultsByEnv":{"default":"93ade1c2dd7a80202d10640f5b1ba398"}}

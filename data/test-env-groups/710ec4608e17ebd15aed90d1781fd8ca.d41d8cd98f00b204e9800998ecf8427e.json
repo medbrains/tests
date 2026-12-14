@@ -1,0 +1,1 @@
+{"id":"710ec4608e17ebd15aed90d1781fd8ca.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/lib/print/patient-id-card.test.ts#renderPatientIdCard > handles missing optional patient demographics cleanly with dashes","name":"handles missing optional patient demographics cleanly with dashes","status":"passed","testResultsByEnv":{"default":"6a9468cd332aae3b99bd51c719f0fd5d"}}
