@@ -1,1 +1,1 @@
-{"id":"45540c99d01a5ea57924af2e6716721d.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-ai::tests::record_metadata_is_dropped_before_the_model","name":"record_metadata_is_dropped_before_the_model","status":"passed","testResultsByEnv":{"default":"3d5a223fb99111c1227ef0e5cd810907"}}
+{"id":"45540c99d01a5ea57924af2e6716721d.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-ai::tests::record_metadata_is_dropped_before_the_model","name":"record_metadata_is_dropped_before_the_model","status":"passed","testResultsByEnv":{"default":"6f4129f50330dd97a35234f6db30112e"}}

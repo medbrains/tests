@@ -1,1 +1,1 @@
-{"id":"dd4062941f45346e645bc1d9c6615ce0.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-server::integration::auth_test::test_protected_no_auth","name":"test_protected_no_auth","status":"passed","testResultsByEnv":{"default":"afad87646169d7d0e835fcb00a5412c5"}}
+{"id":"dd4062941f45346e645bc1d9c6615ce0.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-server::integration::auth_test::test_protected_no_auth","name":"test_protected_no_auth","status":"passed","testResultsByEnv":{"default":"7d003ba1c3da664d0f3f7b885d0f2dea"}}

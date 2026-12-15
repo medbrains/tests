@@ -1,0 +1,1 @@
+{"id":"287c9b08fe03824023063ab84583d8b6.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/hooks/useGlobalScanner.test.tsx#useGlobalScanner > discards oversized bursts safely and cleans up listener on unmount","name":"discards oversized bursts safely and cleans up listener on unmount","status":"passed","testResultsByEnv":{"default":"51bb20c408257fdc96a8e55a6dc1f6a4"}}
