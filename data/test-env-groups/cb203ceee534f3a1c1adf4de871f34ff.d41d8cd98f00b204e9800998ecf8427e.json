@@ -1,0 +1,1 @@
+{"id":"cb203ceee534f3a1c1adf4de871f34ff.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/pages/opd/triage-hitl-strip.test.tsx#OpdTriageHitlStrip > hides completely without opd.vitals.create permission","name":"hides completely without opd.vitals.create permission","status":"passed","testResultsByEnv":{"default":"64a8cec251fe33c4a067e741eb0d4273"}}
