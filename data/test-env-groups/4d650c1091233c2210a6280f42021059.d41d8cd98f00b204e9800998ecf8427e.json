@@ -1,1 +1,1 @@
-{"id":"4d650c1091233c2210a6280f42021059.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-terminology::search::tests::user_text_cannot_inject_wildcards","name":"user_text_cannot_inject_wildcards","status":"passed","testResultsByEnv":{"default":"2ecbc73c1b9d1cfeb905ed9dbdef9dfc"}}
+{"id":"4d650c1091233c2210a6280f42021059.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-terminology::search::tests::user_text_cannot_inject_wildcards","name":"user_text_cannot_inject_wildcards","status":"passed","testResultsByEnv":{"default":"32a3a013d7b3d5a608e3f2b32eab0364"}}

@@ -1,1 +1,1 @@
-{"id":"72d041bb5b8a3de4ced610e951871082.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-authz-spicedb::spicedb_smoke::check_write_revoke_roundtrip","name":"check_write_revoke_roundtrip","status":"passed","testResultsByEnv":{"default":"80411fd1e52406ef4dfcd6a9413db32e"}}
+{"id":"72d041bb5b8a3de4ced610e951871082.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-authz-spicedb::spicedb_smoke::check_write_revoke_roundtrip","name":"check_write_revoke_roundtrip","status":"passed","testResultsByEnv":{"default":"478a3101f7c425916b4b664fad3874b7"}}
