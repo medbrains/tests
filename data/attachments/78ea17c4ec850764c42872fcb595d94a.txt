@@ -1,0 +1,3 @@
+[slot 1] E2E temp users: 27 run=mxx1ebc0
+[slot 0] E2E temp users: 27 run=mxx1ebby
+[slot 2] E2E temp users: 27 run=mxx1ebc0
