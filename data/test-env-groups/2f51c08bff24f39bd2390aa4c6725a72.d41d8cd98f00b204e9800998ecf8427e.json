@@ -1,0 +1,1 @@
+{"id":"2f51c08bff24f39bd2390aa4c6725a72.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-server::integration::ipd_admission_guard_test::failed_care_team_grant_rolls_back_admission_atomically","name":"failed_care_team_grant_rolls_back_admission_atomically","status":"passed","testResultsByEnv":{"default":"dbdbc678f4ac4f92c878663bda080d9d"}}

@@ -1,0 +1,1 @@
+{"id":"85e8e49c894c8bbcebb74c7d5d6fef34.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-server::integration::money_db_constraints_test::db_rejects_negative_and_sub_paise_money_values","name":"db_rejects_negative_and_sub_paise_money_values","status":"passed","testResultsByEnv":{"default":"5e305fe33ed6e81d0c3e8c84467ee0ca"}}

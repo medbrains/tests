@@ -1,0 +1,10 @@
+CRAWLED receptionist /home []
+CRAWLED receptionist /dashboard [{"page":"/dashboard","what":"blank page"}]
+CRAWLED receptionist /approvals []
+CRAWLED receptionist /health-pulse []
+CRAWLED receptionist /camp []
+CRAWLED receptionist /uhi-requests []
+CRAWLED receptionist /marketing []
+CRAWLED receptionist /admin/documents []
+CRAWLED receptionist /admin/queues []
+ROBUSTNESS receptionist {"pages":9,"problems":[{"page":"/dashboard","what":"blank page"}]}

@@ -1,0 +1,8 @@
+CRAWLED lab_technician /home []
+CRAWLED lab_technician /dashboard []
+CRAWLED lab_technician /approvals []
+CRAWLED lab_technician /health-pulse []
+CRAWLED lab_technician /uhi-requests []
+CRAWLED lab_technician /admin/documents []
+CRAWLED lab_technician /admin/knowledge-changes []
+ROBUSTNESS lab_technician {"pages":7,"problems":[]}
