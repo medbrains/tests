@@ -1,1 +1,0 @@
-{"id":"a3e4bc90a52cbb48dbb58e73a48f4dde.d902db1842dfc1663c08f01173aab20e","fullName":"screens/nav-screens-by-role.spec.ts › Screens by role (126 gated, 2 ungated) › /admin/api-keys refuses a role lacking admin.api_keys.list","name":"/admin/api-keys refuses a role lacking admin.api_keys.list","status":"passed","testResultsByEnv":{"default":"6328eb75353262a403457deb2031f91b"}}

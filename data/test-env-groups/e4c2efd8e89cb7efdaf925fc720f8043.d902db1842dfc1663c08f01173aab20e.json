@@ -1,0 +1,1 @@
+{"id":"e4c2efd8e89cb7efdaf925fc720f8043.d902db1842dfc1663c08f01173aab20e","fullName":"screens/nav-screens-by-role.spec.ts › Screens by role (127 gated, 2 ungated) › /admin/webhooks refuses a role lacking admin.webhooks.list","name":"/admin/webhooks refuses a role lacking admin.webhooks.list","status":"passed","testResultsByEnv":{"default":"d054bec40f5937eaee389f64a406ba60"}}

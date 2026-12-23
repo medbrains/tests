@@ -1,1 +1,0 @@
-{"id":"ba6e5ea98dd37ed311e8bf039c74e74d.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-authz-spicedb::bin/spicedb-schema-write::tests::refuses_missing_or_devsecret_outside_development","name":"refuses_missing_or_devsecret_outside_development","status":"passed","testResultsByEnv":{"default":"f7dc902f8b2cdd688b57df219c9035e9"}}
