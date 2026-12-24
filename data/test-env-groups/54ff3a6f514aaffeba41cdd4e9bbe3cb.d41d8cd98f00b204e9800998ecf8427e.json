@@ -1,0 +1,1 @@
+{"id":"54ff3a6f514aaffeba41cdd4e9bbe3cb.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-control-plane::infra_cloud_parsers_tests::parses_aws_get_products_and_verifies_exact_linux_shared_regional_sku","name":"parses_aws_get_products_and_verifies_exact_linux_shared_regional_sku","status":"passed","testResultsByEnv":{"default":"23bac820b25a8d2e734f72301831f5d0"}}

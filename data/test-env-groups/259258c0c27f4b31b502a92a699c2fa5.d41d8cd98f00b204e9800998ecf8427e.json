@@ -1,0 +1,1 @@
+{"id":"259258c0c27f4b31b502a92a699c2fa5.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-server::integration::mfa_mandatory_enforcement_test::server_blocks_api_until_mandated_role_activates_mfa","name":"server_blocks_api_until_mandated_role_activates_mfa","status":"passed","testResultsByEnv":{"default":"fe264128964f441648da28c236033a68"}}
