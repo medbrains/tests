@@ -1,0 +1,3 @@
+[slot 1] E2E temp users: 27 run=my468cmq
+[slot 2] E2E temp users: 27 run=my468cmt
+[slot 0] E2E temp users: 27 run=my468cmp

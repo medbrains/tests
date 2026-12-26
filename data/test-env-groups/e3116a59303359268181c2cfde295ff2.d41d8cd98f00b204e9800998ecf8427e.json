@@ -1,1 +1,1 @@
-{"id":"e3116a59303359268181c2cfde295ff2.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-db::query_budget::tests::assert_sql_budget_enforces_ceiling","name":"assert_sql_budget_enforces_ceiling","status":"passed","testResultsByEnv":{"default":"9ea72272bdc7350dea0c6e5f992472c3"}}
+{"id":"e3116a59303359268181c2cfde295ff2.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-db::query_budget::tests::assert_sql_budget_enforces_ceiling","name":"assert_sql_budget_enforces_ceiling","status":"passed","testResultsByEnv":{"default":"8ab0aefcddcda34aa6039508e94adb5f"}}
