@@ -1,1 +1,1 @@
-{"id":"d1c6d6492417177d99fe59615da6dbb2.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-server-services::llm::tests::bedrock_defaults_to_mumbai","name":"bedrock_defaults_to_mumbai","status":"passed","testResultsByEnv":{"default":"982d3b8956003561c80147c8f96f3f7d"}}
+{"id":"d1c6d6492417177d99fe59615da6dbb2.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-server-services::llm::tests::bedrock_defaults_to_mumbai","name":"bedrock_defaults_to_mumbai","status":"passed","testResultsByEnv":{"default":"1802755a59629f67bd86e3df0ba0bd3e"}}
