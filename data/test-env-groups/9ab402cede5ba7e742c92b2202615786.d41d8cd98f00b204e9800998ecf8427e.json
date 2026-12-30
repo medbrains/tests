@@ -1,1 +1,0 @@
-{"id":"9ab402cede5ba7e742c92b2202615786.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-server::integration::pharmacy_buy_outside_test::a_buy_outside_line_is_never_billed_nor_asked_for_at_the_payment_gate","name":"a_buy_outside_line_is_never_billed_nor_asked_for_at_the_payment_gate","status":"passed","testResultsByEnv":{"default":"4399db62066e3419c77ae79540bbfe1f"}}
