@@ -1,0 +1,1 @@
+{"id":"9c862c127f177c5d98f32f41d370889f.d41d8cd98f00b204e9800998ecf8427e","fullName":"src/pages/admin/kernel/status.test.ts#authorisation engine status > recognises spicedb+outbox as a healthy configured engine","name":"recognises spicedb+outbox as a healthy configured engine","status":"passed","testResultsByEnv":{"default":"2036849c71ff701ae982dadafee6fe91"}}
