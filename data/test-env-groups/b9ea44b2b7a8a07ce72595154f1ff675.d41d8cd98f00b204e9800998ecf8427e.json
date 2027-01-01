@@ -1,0 +1,1 @@
+{"id":"b9ea44b2b7a8a07ce72595154f1ff675.d41d8cd98f00b204e9800998ecf8427e","fullName":"medbrains-server-core::middleware::authorization::outcome_tests::a_partial_outage_still_grants_a_clinician_with_a_real_grant","name":"a_partial_outage_still_grants_a_clinician_with_a_real_grant","status":"passed","testResultsByEnv":{"default":"f2978131ed36a0b820a1c60c61f8d4c7"}}
